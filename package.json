@@ -1,0 +1,11 @@
+{
+  "name": "@ndxbn/skills",
+  "version": "0.1.0",
+  "description": "ndxbn's skill collection",
+  "license": "MIT",
+  "private": true,
+  "keywords": ["pi-package", "skills"],
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
